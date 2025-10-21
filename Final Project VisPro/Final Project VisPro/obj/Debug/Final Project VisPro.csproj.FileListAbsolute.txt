@@ -1,0 +1,13 @@
+C:\Users\user\source\repos\Final Project VisPro\Final Project VisPro\obj\Debug\Final Project VisPro.csproj.AssemblyReference.cache
+C:\Users\user\source\repos\Final Project VisPro\Final Project VisPro\obj\Debug\Final_Project_VisPro.Properties.Resources.resources
+C:\Users\user\source\repos\Final Project VisPro\Final Project VisPro\obj\Debug\Final Project VisPro.csproj.GenerateResource.cache
+C:\Users\user\source\repos\Final Project VisPro\Final Project VisPro\obj\Debug\Final Project VisPro.csproj.CoreCompileInputs.cache
+C:\Users\user\source\repos\Final Project VisPro\Final Project VisPro\bin\Debug\Final Project VisPro.exe.config
+C:\Users\user\source\repos\Final Project VisPro\Final Project VisPro\bin\Debug\Final Project VisPro.exe
+C:\Users\user\source\repos\Final Project VisPro\Final Project VisPro\bin\Debug\Final Project VisPro.pdb
+C:\Users\user\source\repos\Final Project VisPro\Final Project VisPro\obj\Debug\Final Project VisPro.exe
+C:\Users\user\source\repos\Final Project VisPro\Final Project VisPro\obj\Debug\Final Project VisPro.pdb
+C:\Users\user\source\repos\Final Project VisPro\Final Project VisPro\obj\Debug\Final Project VisPro.exe.config
+C:\Users\user\source\repos\Final Project VisPro\Final Project VisPro\obj\Debug\Final_Project_VisPro.Form1.resources
+C:\Users\user\source\repos\Final Project VisPro\Final Project VisPro\obj\Debug\Final_Project_VisPro.Form2.resources
+C:\Users\user\source\repos\Final Project VisPro\Final Project VisPro\obj\Debug\Final_Project_VisPro.Form3.resources
